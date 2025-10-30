@@ -1,0 +1,41 @@
+name: Bug
+description: File a bug report
+body:
+  - type: textarea
+    attributes:
+      label: Summary
+      description: Summarize the bug encountered concisely
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Environment
+      description: The environment(s) where the issue was observed
+      multiple: true
+      options:
+        - Development
+        - Staging
+        - Production
+  - type: textarea
+    attributes:
+      label: Steps to reproduce
+      description: How one can reproduce the issue? - this is very important
+  - type: textarea
+    attributes:
+      label: Current bug behavior
+      description: What actually happens?
+  - type: textarea
+    attributes:
+      label: Expected correct behavior
+      description: What should you see instead?
+  - type: textarea
+    attributes:
+      label: Relevant logs and/or screenshots
+      description: If applicable, provide relevant log output or screenshots
+  - type: textarea
+    attributes:
+      label: Possible fixes
+      description: "IMPORTANT: Do your own research"
+  - type: textarea
+    attributes:
+      label: Additional notes
+      description: Mention any additional notes that might be of relevance

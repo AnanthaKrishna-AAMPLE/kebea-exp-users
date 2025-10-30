@@ -1,0 +1,19 @@
+
+# Directories
+node_modules
+documentation
+
+# Files
+.env*
+!.env.example
+!.envrc.example
+yarn-error.log
+
+# Yarn berry PnP related
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions

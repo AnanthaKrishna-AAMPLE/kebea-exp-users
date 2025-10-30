@@ -1,0 +1,23 @@
+name: Feature
+description: Request a feature
+body:
+  - type: textarea
+    attributes:
+      label: Summary
+      description: Summarize the feature
+  - type: textarea
+    attributes:
+      label: Expected behaviour
+      description: What is the expected behaviour once this feature is implemented?
+  - type: textarea
+    attributes:
+      label: Current behaviour
+      description: Mention any current behaviour related to the new feature
+  - type: textarea
+    attributes:
+      label: Benefits
+      description: How will this feature help? If it is an improvement and not a business requirement
+  - type: textarea
+    attributes:
+      label: Additional notes
+      description: Mention any additional notes that might be of relevance

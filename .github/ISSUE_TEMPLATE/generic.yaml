@@ -1,0 +1,11 @@
+name: Generic
+description: General purpose
+body:
+  - type: textarea
+    attributes:
+      label: Summary
+      description: Summarize the issue concisely
+  - type: textarea
+    attributes:
+      label: Additional notes
+      description: Mention any additional notes that might be of relevance

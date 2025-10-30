@@ -1,0 +1,19 @@
+#-------------------------------------------------------------------------------------------------
+# Set the value for the following environment variables
+#-------------------------------------------------------------------------------------------------
+# Doppler personal access token or Doppler config service token 
+export DOPPLER_TOKEN=<insert-value-here-without-space-after-equals>
+
+# Name of the doppler project
+export DOPPLER_PROJECT=<insert-value-here-without-space-after-equals>
+
+# Name of config under the specified project to fetch secrets from
+export DOPPLER_CONFIG=<insert-value-here-without-space-after-equals>
+
+#-------------------------------------------------------------------------------------------------
+# Fetch and load the doppler secrets from the project's doppler config as specified in above environment variables
+set -a
+source <(doppler secrets download --no-file --format env)
+set +a
+
+#-------------------------------------------------------------------------------------------------
