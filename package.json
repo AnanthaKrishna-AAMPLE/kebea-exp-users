@@ -1,7 +1,7 @@
 {
-  "name": "slim-bp",
-  "version": "5.1.3",
-  "description": "Fastify boilerplate (slim version) to be used for all services in AAMPLE server-side projects",
+  "name": "kebea-xp-users",
+  "version": "0.1.0",
+  "description": "This repository contains the backend user module for KEBEA experience application",
   "main": "index.js",
   "scripts": {
     "test": "cross-env echo \"Error: no test specified\" && exit 1",
@@ -16,17 +16,13 @@
     "docker:dev": ""
   },
   "keywords": [
-    "fastify-boilerplate",
-    "fastify-boilerplate-slim",
-    "aample-boilerplate-slim",
-    "fastify",
+    "kebea-exp",
+    "kebea",
     "aample"
   ],
-  "author": "Nagarjun <nagarjun@aample.in>",
+  "author": "Anantha Krishna <anantha.krishna@aample.in>",
   "contributors": [
-    "Arun Shekar <arun.shekar@aample.in>",
-    "Varuna S <varuna.s@aample.in>",
-    "Anantha Krishna <anantha.krishna@aample.in>"
+    "Srinidhi <srinidhi@aample.in>"
   ],
   "license": "SEE LICENSE IN LICENSE",
   "engines": {
@@ -65,5 +61,6 @@
   },
   "commitlint": {
     "extends": "@commitlint/config-conventional"
-  }
+  },
+  "packageManager": "yarn@4.10.3"
 }
